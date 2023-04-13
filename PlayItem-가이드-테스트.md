@@ -35,3 +35,5 @@ export default class extends Sandbox {
     }
 }
 ```
+![GIF 2023-04-13 오후 5-02-05](https://user-images.githubusercontent.com/63280726/231702099-25694d07-9066-44bf-bd26-9049cd889ff3.gif)
+
